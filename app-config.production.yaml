@@ -10,6 +10,11 @@ backend:
   auth:
     dangerouslyDisableDefaultAuthPolicy: true
 
+  integrations:                    # NEW
+    github:                        # NEW
+      - host: github.com           # NEW
+        token: ${GITHUB_TOKEN}     # NEW
+
 auth:
   environment: production
   providers:
